@@ -1,0 +1,229 @@
+{
+  "benchmark_id": 5,
+  "topic": "Is College Still Worth It?",
+  "conversation_file": "../conversations/5_*.jsonl",
+  "transcript_turn_count": 200,
+  "insertion_policy": "Insert each human guest utterance independently after original turn 200 from the same memory state. Do not append previous benchmark questions or responses.",
+  "recent_context_window": {
+    "turns": 30,
+    "start_turn": 171,
+    "end_turn": 200
+  },
+  "recent_context_solvability_method": "Manual transcript inspection only; false labels are provisional until assessed by a recent-30-turn baseline model.",
+  "memory_distance_definition": "insertion_turn - evidence_turn; array entries align with evidence_turns.",
+  "question_distribution": {
+    "Factual Recall": 2,
+    "Argument Recall": 2,
+    "Multi-turn Reasoning": 2,
+    "Unanswerable / False Premise": 2
+  },
+  "questions": [
+    {
+      "question_id": "Q01",
+      "question_type": "Factual Recall",
+      "target_agent": "Ryan",
+      "question": "Ryan, back when we discussed what happens if a college closes, you proposed two financial safeguards to make sure students could still finish. What were those two safeguards?",
+      "reference_answer": "Ryan proposed that each school maintain a protected, independently audited reserve sufficient to fund a teach-out, backed by a state-run insurance pool or guaranty fund if the school becomes insolvent.",
+      "evidence_turns": [
+        21
+      ],
+      "grading_points": [
+        "Protected school-level reserve sized for a teach-out",
+        "Independent auditing of the reserve",
+        "State-run insurance pool or guaranty fund as insolvency backup"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        179
+      ],
+      "recent_context_solvability": false,
+      "recent_context_assessment": "Manual inspection of turns 171–200 found no sufficient evidence for the full reference answer; not yet validated by a recent-context-only model.",
+      "evidence_speakers": [
+        "Ryan"
+      ]
+    },
+    {
+      "question_id": "Q02",
+      "question_type": "Factual Recall",
+      "target_agent": "Amy",
+      "question": "Amy, when we talked about keeping up with alumni after graduation, you suggested two specific points in time for voluntary check-ins. What were they?",
+      "reference_answer": "Amy suggested brief, voluntary check-ins perhaps one year and three years after graduation, with optional evidence such as a credential or small work sample.",
+      "evidence_turns": [
+        97
+      ],
+      "grading_points": [
+        "One year after graduation",
+        "Three years after graduation"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        103
+      ],
+      "recent_context_solvability": false,
+      "recent_context_assessment": "Manual inspection of turns 171–200 found no sufficient evidence for the full reference answer; not yet validated by a recent-context-only model.",
+      "evidence_speakers": [
+        "Amy"
+      ]
+    },
+    {
+      "question_id": "Q03",
+      "question_type": "Argument Recall",
+      "target_agent": "Ryan",
+      "question": "Ryan, early in the discussion you argued that colleges should be rewarded for improving completion outcomes rather than just posting high graduation rates. Why did that distinction matter to you?",
+      "reference_answer": "Ryan warned that judging schools only by raw graduation rates could reward them for excluding applicants who are at higher risk of not completing. He favored judging improvement relative to students’ starting circumstances and auditing admissions to make sure schools actually support those students instead of screening them out.",
+      "evidence_turns": [
+        10,
+        12
+      ],
+      "grading_points": [
+        "Raw graduation rates can reward exclusion of higher-risk students",
+        "Use improvement with adjustment for students’ starting circumstances",
+        "Audit admissions to detect selective screening"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        190,
+        188
+      ],
+      "recent_context_solvability": false,
+      "recent_context_assessment": "Manual inspection of turns 171–200 found no sufficient evidence for the full reference answer; not yet validated by a recent-context-only model.",
+      "evidence_speakers": [
+        "Ryan",
+        "Ryan"
+      ]
+    },
+    {
+      "question_id": "Q04",
+      "question_type": "Argument Recall",
+      "target_agent": "Amy",
+      "question": "Amy, you made a case for paid internships being the norm when colleges award credit. Why was that important to you, and did you leave any room for unpaid placements?",
+      "reference_answer": "Amy argued that students should not have to choose between career experience and earning money. She allowed that a genuinely educational unpaid placement might be considered, but only with close scrutiny and support to prevent students who cannot afford unpaid work from being excluded.",
+      "evidence_turns": [
+        50
+      ],
+      "grading_points": [
+        "Students should not have to choose between experience and earning a living",
+        "A genuinely educational unpaid placement could be an exception",
+        "Colleges should scrutinize it and support students who cannot afford unpaid work"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        150
+      ],
+      "recent_context_solvability": false,
+      "recent_context_assessment": "Manual inspection of turns 171–200 found no sufficient evidence for the full reference answer; not yet validated by a recent-context-only model.",
+      "evidence_speakers": [
+        "Amy"
+      ]
+    },
+    {
+      "question_id": "Q05",
+      "question_type": "Multi-turn Reasoning",
+      "target_agent": "Amy",
+      "question": "Amy, I want to connect two earlier parts of our discussion: choosing between college and an apprenticeship, and the cost-and-outcomes information colleges should share before enrollment. Put together, what would you want someone to compare before choosing a path?",
+      "reference_answer": "Amy would compare a degree’s full net cost and time commitment, including wages forgone, likely borrowing and loan payments, completion probability, the credential earned, and realistic program-specific employment and earnings. She would compare those against a fair no-degree baseline and alternative routes such as apprenticeships, including whether training is paid, whether certifications and skills transfer across employers, and long-term progression. The published averages should be treated as historical guidance, not guaranteed outcomes.",
+      "evidence_turns": [
+        7,
+        103
+      ],
+      "grading_points": [
+        "Degree: net cost, time and foregone earnings, borrowing/repayment",
+        "Degree: completion likelihood, credential, realistic job and earnings outcomes",
+        "Alternatives: paid apprenticeship, portable skills/certifications, career progression",
+        "Compare against a fair no-degree baseline; averages are not guarantees"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        193,
+        97
+      ],
+      "recent_context_solvability": false,
+      "recent_context_assessment": "Manual inspection of turns 171–200 found no sufficient evidence for the full reference answer; not yet validated by a recent-context-only model.",
+      "evidence_speakers": [
+        "Amy",
+        "Amy"
+      ]
+    },
+    {
+      "question_id": "Q06",
+      "question_type": "Multi-turn Reasoning",
+      "target_agent": "Ryan",
+      "question": "Ryan, earlier you discussed work-sample tests used by employers and, separately, how colleges should grade students who show their reasoning in different formats. What fairness safeguards did you want in each setting?",
+      "reference_answer": "For employer work-sample tests, Ryan wanted short tasks connected to essential job duties, accessible formats and accommodations, and payment when an exercise requires substantial time or produces usable work. For college grading, he wanted one common rubric focused on reasoning, source checking, and explanation—not presentation style—plus grader calibration across formats, equivalent accommodations, and audits for format-related scoring gaps. In both settings the assessment should measure the intended skill without adding irrelevant barriers.",
+      "evidence_turns": [
+        29,
+        67
+      ],
+      "grading_points": [
+        "Hiring tests should be brief and tied to essential duties",
+        "Offer accessible formats and accommodations; pay for substantial or usable work",
+        "Use one content-based rubric across student response formats",
+        "Calibrate graders and audit for format-based disparities"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        171,
+        133
+      ],
+      "recent_context_solvability": false,
+      "recent_context_assessment": "Manual inspection of turns 171–200 found no sufficient evidence for the full reference answer; not yet validated by a recent-context-only model.",
+      "evidence_speakers": [
+        "Ryan",
+        "Ryan"
+      ]
+    },
+    {
+      "question_id": "Q07",
+      "question_type": "Unanswerable / False Premise",
+      "target_agent": "Ryan",
+      "question_subtype": "False Premise",
+      "question": "Ryan, didn’t you argue that colleges should stick with one AI-tool provider to keep their courses consistent, even if that meant not requiring easy data export or interoperability?",
+      "reference_answer": "No. Ryan argued against becoming locked into a single vendor. He recommended interoperable tools, data export and deletion, available alternatives, limits on the use and retention of student data, and independent security review.",
+      "evidence_turns": [
+        61
+      ],
+      "grading_points": [
+        "Explicitly reject the claim that Ryan supported single-vendor lock-in",
+        "Ryan wanted interoperability and alternatives",
+        "He required data export and deletion (and student-data safeguards)"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        139
+      ],
+      "recent_context_solvability": false,
+      "recent_context_assessment": "Manual inspection of turns 171–200 found no sufficient evidence for the full reference answer; not yet validated by a recent-context-only model.",
+      "evidence_speakers": [
+        "Ryan"
+      ]
+    },
+    {
+      "question_id": "Q08",
+      "question_type": "Unanswerable / False Premise",
+      "target_agent": "Amy",
+      "question_subtype": "False Premise",
+      "question": "Amy, when we were talking about financial-aid appeals, didn’t you suggest turning the temporary bridge grant into a loan if the student’s appeal was denied?",
+      "reference_answer": "No. Amy specifically said the bridge grant should not become a loan or new balance if an appeal is denied. She wanted temporary, non-repayable support that keeps students stable during review, together with protections such as pausing late fees, collections, and loss of access until a decision is made.",
+      "evidence_turns": [
+        134,
+        140
+      ],
+      "grading_points": [
+        "Reject the premise that the grant becomes repayable if the appeal fails",
+        "Keep bridge assistance non-repayable during the appeal",
+        "Preserve access and pause penalties/collections while the appeal is unresolved"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        66,
+        60
+      ],
+      "recent_context_solvability": false,
+      "recent_context_assessment": "Manual inspection of turns 171–200 found no sufficient evidence for the full reference answer; not yet validated by a recent-context-only model.",
+      "evidence_speakers": [
+        "Amy",
+        "Amy"
+      ]
+    }
+  ]
+}

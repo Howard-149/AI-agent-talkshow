@@ -23,6 +23,12 @@ def ensure_floor_interaction(data: Any, session: AgentSession | None = None) -> 
         consumer = AVSpeechConsumer(session) if session is not None else ConsoleSpeechConsumer()
         interaction = ThinkActionInteraction(consumer)
         data.floor_interaction = interaction
+    if isinstance(interaction, ThinkActionInteraction) and getattr(data, "public_memory", None) is None:
+        from agent.memory import attach_public_memory
+
+        # TALKSHOW_PUBLIC_MEMORY=1: the consumer reports heard lines to memory (else no-op).
+        # Think & Action only; the legacy text-only interaction has no speech consumer.
+        attach_public_memory(data, interaction.consumer)
     return interaction
 
 

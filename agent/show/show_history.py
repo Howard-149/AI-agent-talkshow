@@ -237,6 +237,10 @@ def append_human(data: object, text: str, *, appraise: bool = True) -> None:
 
     if isinstance(data, TalkShowData):
         data.show_history.append("human", text)
+        if data.public_memory is not None and text.strip():  # appended: it is the last line
+            from agent.memory import on_human_line
+
+            on_human_line(data, data.show_history.lines[-1])
         if appraise:
             _schedule_appraisal(data, "human", text)
 

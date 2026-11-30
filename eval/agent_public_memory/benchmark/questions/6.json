@@ -1,0 +1,152 @@
+{
+  "benchmark_id": 6,
+  "topic": "Does Money Really Buy Happiness?",
+  "conversation_file": "../conversations/6_*.jsonl",
+  "transcript_turn_count": 200,
+  "insertion_policy": "After turn 200; each question is an independent insertion using only preceding transcript.",
+  "recent_context_window": {
+    "turns": 30,
+    "start_turn": 171,
+    "end_turn": 200
+  },
+  "recent_context_solvability_method": "Manual check against turns 171–200, not an independent LLM performance test.",
+  "memory_distance_definition": "insertion_turn - evidence_turn; array entries align with evidence_turns.",
+  "question_distribution": {
+    "Factual Recall": 2,
+    "Argument Recall": 2,
+    "Multi-turn Reasoning": 2,
+    "Unanswerable / False Premise": 2
+  },
+  "questions": [
+    {
+      "question_id": "Q01",
+      "question_type": "Factual Recall",
+      "target_agent": "Amy",
+      "question": "Amy, near the start you gave an example of spending money to help family members stay close. What exactly did you suggest paying for, and who would it bring together?",
+      "reference_answer": "Amy suggested paying for a train trip so siblings who live far apart could spend a weekend together. The value came from their time and shared memories, not the cost of the trip.",
+      "evidence_turns": [
+        10
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        190
+      ],
+      "recent_context_solvability": false
+    },
+    {
+      "question_id": "Q02",
+      "question_type": "Factual Recall",
+      "target_agent": "Ryan",
+      "question": "Ryan, you once gave a short list of situations that should trigger quick emergency help for families. Can you remind me which situations you named?",
+      "reference_answer": "Ryan named a sudden drop in income, a utility shutoff notice, and an urgent housing or medical expense.",
+      "evidence_turns": [
+        47
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        153
+      ],
+      "recent_context_solvability": false
+    },
+    {
+      "question_id": "Q03",
+      "question_type": "Argument Recall",
+      "target_agent": "Ryan",
+      "question": "Ryan, when we were discussing mistakes in emergency-aid applications, why did you insist on treating honest errors differently from deliberate fraud?",
+      "reference_answer": "Ryan argued that honest mistakes should be corrected through a simple review process, while penalties should be reserved for deliberate fraud. If families fear punishment for good-faith errors, they may delay asking for help until a manageable financial shock becomes a crisis.",
+      "evidence_turns": [
+        49
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        151
+      ],
+      "recent_context_solvability": false
+    },
+    {
+      "question_id": "Q04",
+      "question_type": "Argument Recall",
+      "target_agent": "Amy",
+      "question": "Amy, earlier you suggested a coordinated benefits statement for families whose earnings were changing. What problem was that meant to solve, and how would it help?",
+      "reference_answer": "Different benefit programs may define earnings differently or adjust benefits on different schedules, causing multiple gradual reductions to hit at once. Amy proposed a coordinated statement using consistent income definitions that shows the combined effect before changes take effect so families and agencies can spot the squeeze early.",
+      "evidence_turns": [
+        68
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        132
+      ],
+      "recent_context_solvability": false
+    },
+    {
+      "question_id": "Q05",
+      "question_type": "Multi-turn Reasoning",
+      "target_agent": "Ryan",
+      "question": "Ryan, you proposed a care navigator for family caregivers and, later, a resolution lead when benefits go wrong. How would those two roles address the same underlying problem, and what would each actually do?",
+      "reference_answer": "Both proposals prevent families from having to navigate fragmented services or repeatedly tell their story. A care navigator would arrange and follow up on respite care, leave, and transportation, with real coordination authority. A resolution lead would coordinate across agencies to fix unexpected benefit cuts or errors, restore payments, meet a deadline, and remain the family's single contact until resolution.",
+      "evidence_turns": [
+        26,
+        28,
+        72
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        174,
+        172,
+        128
+      ],
+      "recent_context_solvability": false
+    },
+    {
+      "question_id": "Q06",
+      "question_type": "Multi-turn Reasoning",
+      "target_agent": "Amy",
+      "question": "Amy, could you connect your earlier ideas about supporting family caregivers with that later experiment comparing cash to time-saving services? What would researchers need to measure to tell whether the support actually improved well-being?",
+      "reference_answer": "Amy initially said financial help for caregivers can fund respite care, transportation, or replacement income, providing breathing room without removing the emotional burden. Later she proposed comparing equal-value cash with time-saving support such as childcare or transport, tracking actual time use and happiness over time. She also wanted to know who gains the time and whether it becomes rest, caregiving, or paid work, because identical support may affect people's wellbeing differently.",
+      "evidence_turns": [
+        18,
+        162,
+        165
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        182,
+        38,
+        35
+      ],
+      "recent_context_solvability": false
+    },
+    {
+      "question_id": "Q07",
+      "question_type": "Unanswerable / False Premise",
+      "question_subtype": "False Premise",
+      "target_agent": "Ryan",
+      "question": "Ryan, earlier, weren't you saying agencies should be allowed to change their categories for service failures as their reporting systems evolve? How were they supposed to show improvement then?",
+      "reference_answer": "No. Ryan explicitly argued for locking failure definitions before tracking begins and preserving the original case history so that reclassifications are visible. Independent auditors should sample cases and compare reported improvements with families' actual outcomes, preventing agencies from improving metrics merely by relabeling failures.",
+      "evidence_turns": [
+        88
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        112
+      ],
+      "recent_context_solvability": false
+    },
+    {
+      "question_id": "Q08",
+      "question_type": "Unanswerable / False Premise",
+      "question_subtype": "False Premise",
+      "target_agent": "Amy",
+      "question": "Amy, when we discussed research on payment timing, didn't you suggest deliberately delaying some families' payments to test whether predictable schedules make people happier?",
+      "reference_answer": "No. Amy explicitly supported comparing a guaranteed payment schedule with existing practice without introducing delays, while tracking actual payment timing and preserving a reliable minimum schedule for everyone.",
+      "evidence_turns": [
+        106
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        94
+      ],
+      "recent_context_solvability": false
+    }
+  ]
+}

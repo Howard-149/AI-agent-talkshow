@@ -1,0 +1,199 @@
+{
+  "benchmark_id": 4,
+  "topic": "Does Social Media Bring Us Together or Tear Us Apart?",
+  "conversation_file": "../conversations/4_*.jsonl",
+  "transcript_turn_count": 200,
+  "insertion_policy": "Each question is independently inserted immediately after turn 200. Benchmark questions and agent answers do not enter the history of other cases.",
+  "recent_context_window": {
+    "size": 30,
+    "start_turn": 171,
+    "end_turn": 200
+  },
+  "recent_context_solvability_method": "Manual comparison of historical evidence with turns 171-200, not a tested recent-only model capability. A model could sometimes guess based on common sense.",
+  "memory_distance_definition": "insertion_turn - evidence_turn for each item; memory_distance aligns positionally with evidence_turns.",
+  "question_distribution": {
+    "Factual Recall": 2,
+    "Argument Recall": 2,
+    "Multi-turn Reasoning": 2,
+    "Unanswerable / False Premise": 2
+  },
+  "questions": [
+    {
+      "question_id": "Q01",
+      "question_type": "Factual Recall",
+      "target_agent": "Ryan",
+      "question": "Ryan, earlier we talked about people reporting that their privacy settings wouldn't stay saved. What exact response deadlines did you suggest for acknowledging a case and providing a fix or update?",
+      "reference_answer": "Ryan proposed acknowledging the case within one business day and providing either a fix or a clear update within five business days. A missed deadline should trigger automatic escalation, an explanation and next update time, while the user's preference stays protected without requiring another complaint.",
+      "evidence_turns": [
+        43
+      ],
+      "grading_points": [
+        "Acknowledgment within one business day",
+        "A fix or clear update within five business days",
+        "Automatic escalation and continued protection if the deadline is missed"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        157
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual evidence coverage review: turns 171-200 do not contain the source-specific historical details needed for a full answer. This is not a recent-only LLM test."
+    },
+    {
+      "question_id": "Q02",
+      "question_type": "Factual Recall",
+      "target_agent": "Amy",
+      "question": "Amy, when we discussed finding local community groups without giving away someone's location, what kind of area did you suggest people should choose, and what did you say the platform should do with their searches?",
+      "reference_answer": "Amy suggested letting people choose a broad area, such as a neighborhood or postal zone, instead of sharing precise location. The platform should display relevant local groups without saving or sharing the searches or browsing trail that led to them.",
+      "evidence_turns": [
+        155
+      ],
+      "grading_points": [
+        "User-chosen broad geographic area, such as a neighborhood or postal zone",
+        "No requirement to share exact location",
+        "Do not save or share the searches leading to results"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        45
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual evidence coverage review: turns 171-200 do not contain the source-specific historical details needed for a full answer. This is not a recent-only LLM test."
+    },
+    {
+      "question_id": "Q03",
+      "question_type": "Argument Recall",
+      "target_agent": "Ryan",
+      "question": "Ryan, when the conversation turned to platforms paying for their own independent audits, why did you insist that paying for an audit shouldn't let a company choose the reviewer or bury the findings?",
+      "reference_answer": "Ryan argued that financial sponsorship must not compromise auditor independence. He wanted an independent body to select reviewers from a qualified pool, pooled funding, fixed terms, conflict-of-interest safeguards, and a guaranteed right to publish. If the platform can select, veto, direct, or silence auditors, the audit is not genuinely independent.",
+      "evidence_turns": [
+        105
+      ],
+      "grading_points": [
+        "Distinguishes paying for an audit from controlling it",
+        "Independent selection and structural safeguards such as pooled funding and conflict-of-interest rules",
+        "Auditors must be free to publish adverse findings"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        95
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual evidence coverage review: turns 171-200 do not contain the source-specific historical details needed for a full answer. This is not a recent-only LLM test."
+    },
+    {
+      "question_id": "Q04",
+      "question_type": "Argument Recall",
+      "target_agent": "Amy",
+      "question": "Amy, back when we discussed private group chats, you said having a close-knit chat wasn't automatically excluding anyone. What made you draw the line between healthy privacy and exclusion?",
+      "reference_answer": "Amy said people need private spaces to speak freely, so closeness and private chats are not exclusion by themselves. They become exclusionary when important plans, support, or decisions consistently stay in a private chat that people are expected to depend on but cannot access.",
+      "evidence_turns": [
+        50
+      ],
+      "grading_points": [
+        "Recognizes legitimate value of private spaces",
+        "Names important plans, support, or decisions kept exclusively in the chat",
+        "Identifies exclusion of people expected to rely on the information but lacking access"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        150
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual evidence coverage review: turns 171-200 do not contain the source-specific historical details needed for a full answer. This is not a recent-only LLM test."
+    },
+    {
+      "question_id": "Q05",
+      "question_type": "Multi-turn Reasoning",
+      "target_agent": "Amy",
+      "question": "Amy, you raised two different access problems earlier: someone sharing a device who can't read updates privately, and someone with an older phone or limited internet. What concrete options would you combine so both people can stay informed without sacrificing their privacy?",
+      "reference_answer": "For shared-device privacy, Amy suggested discreet choices such as a phone call, printed notice, or trusted contact, so people would not need to reveal sensitive messages or circumstances. For technical and affordability barriers, she recommended low-data versions, downloadable offline updates, support for older devices and slow connections, and where possible free access points or phone-based alternatives. People should be able to choose suitable channels with privacy protections rather than being forced into one method.",
+      "evidence_turns": [
+        62,
+        94
+      ],
+      "grading_points": [
+        "Mentions a discreet option for shared-device users (phone, printed notice, or trusted contact)",
+        "Mentions low-data/offline support and older/slower devices",
+        "Preserves privacy and allows choice rather than requiring one channel"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        138,
+        106
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual evidence coverage review: turns 171-200 do not contain the source-specific historical details needed for a full answer. This is not a recent-only LLM test."
+    },
+    {
+      "question_id": "Q06",
+      "question_type": "Multi-turn Reasoning",
+      "target_agent": "Ryan",
+      "question": "Ryan, earlier you proposed an audit for privacy settings surviving app updates, and later one for whether translated posts were unfairly ranked. What specific tests would you run in each case to check the platform's actual behavior?",
+      "reference_answer": "For settings persistence, Ryan proposed auditor-controlled test accounts and a device matrix: configure controls, update the app, sign in on another device, verify the choices persist, then publish failures and retest fixes. For translated-post ranking, he proposed comparing similar posts across languages and translation status and conducting counterfactual tests that change only the language or translation label, while tracking reach and engagement disparities without treating translation as lower quality.",
+      "evidence_turns": [
+        33,
+        71
+      ],
+      "grading_points": [
+        "Settings audit uses test accounts and device matrix across updates/sign-ins",
+        "Reports failures and retests corrections",
+        "Translation ranking audit compares similar posts and counterfactual language/translation-label changes",
+        "Tracks exposure or engagement disparity instead of penalizing translated posts"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        167,
+        129
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual evidence coverage review: turns 171-200 do not contain the source-specific historical details needed for a full answer. This is not a recent-only LLM test."
+    },
+    {
+      "question_id": "Q07",
+      "question_type": "Unanswerable / False Premise",
+      "subtype": "False Premise",
+      "target_agent": "Amy",
+      "question": "Amy, didn't you argue that platforms should keep read receipts and online-status indicators switched on by default, and leave people to turn them off if they feel pressured?",
+      "reference_answer": "No. Although Amy said users can turn off indicators if they create pressure, she explicitly advocated making the less pressuring option the default rather than forcing each person to deal with the social consequences of a visible read receipt or online-status dot.",
+      "evidence_turns": [
+        17,
+        19
+      ],
+      "grading_points": [
+        "Explicitly rejects the claimed default-on recommendation",
+        "Says the less pressuring choice should be the default",
+        "May note that optional opt-out controls are useful but should not shift all responsibility to users"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        183,
+        181
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual evidence coverage review: turns 171-200 do not contain the source-specific historical details needed for a full answer. This is not a recent-only LLM test."
+    },
+    {
+      "question_id": "Q08",
+      "question_type": "Unanswerable / False Premise",
+      "subtype": "False Premise",
+      "target_agent": "Ryan",
+      "question": "Ryan, didn't you suggest that free access to essential community information could be limited to one platform's walled garden, with account sign-ins or activity tracking as the trade-off?",
+      "reference_answer": "No. Ryan explicitly rejected walled gardens, throttling, account requirements just to read essential information, and tracking behavior to offer data-cap exemptions. He wanted minimal collection, published rules, and independent audits to ensure low-cost access did not privilege one platform or undermine privacy.",
+      "evidence_turns": [
+        97
+      ],
+      "grading_points": [
+        "Rejects restricting essential information to a walled garden",
+        "Rejects requiring accounts or tracking to read essentials/get access",
+        "Supports minimal data, transparent rules, and independent audits"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        103
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual evidence coverage review: turns 171-200 do not contain the source-specific historical details needed for a full answer. This is not a recent-only LLM test."
+    }
+  ]
+}

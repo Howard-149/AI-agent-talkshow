@@ -1,0 +1,201 @@
+{
+  "benchmark_id": 3,
+  "topic": "Should We Trust AI to Make Important Decisions?",
+  "conversation_file": "../conversations/3_*.jsonl",
+  "transcript_turn_count": 200,
+  "insertion_policy": "Each question is an independent human-guest callback inserted immediately after turn 200; do not include the other callbacks or reference answers in its history.",
+  "recent_context_window": {
+    "turns": 30,
+    "start_turn": 171,
+    "end_turn": 200
+  },
+  "recent_context_solvability_method": "Manual historical-evidence coverage check, not an empirical recent-only LLM result. Generic inferences and correct guesses remain possible.",
+  "memory_distance_definition": "200 - each evidence turn, positionally aligned with evidence_turns",
+  "question_distribution": {
+    "Factual Recall": 2,
+    "Argument Recall": 2,
+    "Multi-turn Reasoning": 2,
+    "False Premise": 2
+  },
+  "questions": [
+    {
+      "question_id": "Q01",
+      "question_type": "Factual Recall",
+      "target_agent": "Ryan",
+      "question": "Ryan, when we talked about reopening a case that was supposedly resolved, you gave specific response deadlines. How quickly should the agency acknowledge it and reassess it, and what changes if someone's essential service is at risk?",
+      "reference_answer": "Ryan specified an acknowledgment within one business day and reassessment within five business days, with same-day action when essential service is at risk. The existing record should be used, protections should remain active, and missed deadlines should escalate automatically.",
+      "evidence_turns": [
+        135
+      ],
+      "grading_points": [
+        "States the one-business-day acknowledgment deadline",
+        "States the five-business-day reassessment deadline",
+        "States that essential-service risk calls for same-day action",
+        "Notes that protections remain active and missed deadlines are escalated automatically"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        65
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual evidence coverage check: turns 171–200 do not contain these earlier specifics or sufficient details for a complete grounded answer. A model may still guess or infer some elements without remembering; this is not a tested recent-only baseline."
+    },
+    {
+      "question_id": "Q02",
+      "question_type": "Factual Recall",
+      "target_agent": "Amy",
+      "question": "Amy, earlier you proposed a specific order for human decision-makers to follow so they wouldn't simply echo an AI recommendation. What should they write down before seeing the AI's view, and what should they record afterward?",
+      "reference_answer": "Amy proposed that decision-makers record their own initial assessment before seeing the AI recommendation, then document why they agree or disagree with it. She also wanted audits of rubber-stamping and staff's actual ability to override recommendations.",
+      "evidence_turns": [
+        55
+      ],
+      "grading_points": [
+        "Records an initial independent human assessment before viewing the AI recommendation",
+        "Documents why the reviewer agrees or disagrees afterward",
+        "Recognizes that this is meant to expose rubber-stamping and protect meaningful override"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        145
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual evidence coverage check: turns 171–200 do not contain these earlier specifics or sufficient details for a complete grounded answer. A model may still guess or infer some elements without remembering; this is not a tested recent-only baseline."
+    },
+    {
+      "question_id": "Q03",
+      "question_type": "Argument Recall",
+      "target_agent": "Ryan",
+      "question": "Ryan, when we were discussing how to test whether AI advice improves real decisions, why did you push back against randomly giving some people access to the recommendation, and what safer ways did you suggest testing it?",
+      "reference_answer": "Ryan opposed randomizing access merely for cleaner evidence because it could place people's essential services at risk. He favored shadow-mode testing or case-mix-adjusted audits first, allowing prospective comparisons only when genuine equipoise exists and no essential service is endangered.",
+      "evidence_turns": [
+        59
+      ],
+      "grading_points": [
+        "Explains that research quality cannot justify putting essential services at risk",
+        "Names shadow-mode testing as a safer initial approach",
+        "Names case-mix-adjusted audits",
+        "Limits prospective experiments to genuine equipoise with appropriate safety"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        141
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual evidence coverage check: turns 171–200 do not contain these earlier specifics or sufficient details for a complete grounded answer. A model may still guess or infer some elements without remembering; this is not a tested recent-only baseline."
+    },
+    {
+      "question_id": "Q04",
+      "question_type": "Argument Recall",
+      "target_agent": "Amy",
+      "question": "Amy, near the beginning you wanted affected communities to help set the standards for judging unequal AI outcomes. Why wasn't it enough to leave those standards to technical experts, and did you mean communities should replace independent oversight?",
+      "reference_answer": "Amy argued that people affected by AI decisions can identify harms that quantitative disparity metrics alone miss, so they need a formal role in setting and reviewing standards. Their input should shape the process alongside independent experts and transparent criteria, not replace independent accountability.",
+      "evidence_turns": [
+        20
+      ],
+      "grading_points": [
+        "Says affected people can surface harms that metrics alone miss",
+        "Describes a formal role in setting and reviewing disparity standards",
+        "Clarifies that community input complements, rather than replaces, expert review and independent accountability"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        180
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual evidence coverage check: turns 171–200 do not contain these earlier specifics or sufficient details for a complete grounded answer. A model may still guess or infer some elements without remembering; this is not a tested recent-only baseline."
+    },
+    {
+      "question_id": "Q05",
+      "question_type": "Multi-turn Reasoning",
+      "target_agent": "Ryan",
+      "question": "Ryan, you spoke earlier about who gets to represent a community when AI fairness rules are set, and much later about whether people can actually navigate an appeal. If you put those two points together, how would you check that these ways of having a voice aren't just working for the easiest people to reach?",
+      "reference_answer": "For community representation, Ryan wanted transparent rules for who gets a seat, how representatives are selected and supported rather than relying on a few unpaid voices, and visible dissent instead of manufactured consensus. For appeals, he wanted people to demonstrate that they understand the decision and appeal steps, plus measurement of successful contact, completion, abandonment, time to file, and outcomes across phone, online, paper, languages, and disability-access modes, broken down by affected group. Both require checking actual access and influence, not nominal opportunities.",
+      "evidence_turns": [
+        22,
+        146
+      ],
+      "grading_points": [
+        "Recalls transparent selection and support for community representatives, avoiding token unpaid participation",
+        "Retains dissent rather than assuming consensus",
+        "Explains testing actual understanding of decisions and appeal steps",
+        "Includes access and completion/drop-off measures across communication, language, and disability-access routes",
+        "Connects both episodes through effective rather than merely formal participation"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        178,
+        54
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual evidence coverage check: turns 171–200 do not contain these earlier specifics or sufficient details for a complete grounded answer. A model may still guess or infer some elements without remembering; this is not a tested recent-only baseline."
+    },
+    {
+      "question_id": "Q06",
+      "question_type": "Multi-turn Reasoning",
+      "target_agent": "Amy",
+      "question": "Amy, can I connect two different moments? Earlier you described a temporary safeguard when an AI system might wrongly deny an essential service. Later you discussed major updates to an AI system that had already been approved. How would your protections work in each situation before people are harmed?",
+      "reference_answer": "For flagged or borderline essential-service decisions, Amy wanted access kept open, a trained human to review the case before denial, an easy appeal and a firm review deadline, without making people wait because the AI was uncertain. For a major update affecting eligibility, recommendations, or access, she wanted fresh independent testing against affected groups and real-world cases before deployment; urgent fixes could use only a narrow, monitored rollout with a rollback plan. Both aim to prevent unchecked AI changes or uncertain recommendations from harming people.",
+      "evidence_turns": [
+        32,
+        150
+      ],
+      "grading_points": [
+        "For individual borderline cases, keeps essential access open and requires trained human review before denial",
+        "Includes a simple appeal and firm deadline with no harmful delay",
+        "For major updates, requires fresh independent testing across groups and real-world cases",
+        "For urgent updates, allows only tightly monitored limited rollout with a rollback plan",
+        "Distinguishes case-level interim protection from version-level deployment safeguards"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        168,
+        50
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual evidence coverage check: turns 171–200 do not contain these earlier specifics or sufficient details for a complete grounded answer. A model may still guess or infer some elements without remembering; this is not a tested recent-only baseline."
+    },
+    {
+      "question_id": "Q07",
+      "question_type": "False Premise",
+      "target_agent": "Ryan",
+      "question": "Ryan, when you talked about handing a delayed appeal to a backup reviewer, didn't you say each handoff should restart the deadline so the new person has a full new window to decide?",
+      "reference_answer": "No. Ryan said the alternate should inherit the original deadline and full decision-making authority. Restarting the clock at each handoff would turn escalation into another delay.",
+      "evidence_turns": [
+        71
+      ],
+      "grading_points": [
+        "Explicitly rejects the claim that a handoff restarts the deadline",
+        "States the alternate inherits the original deadline",
+        "States the alternate inherits full authority",
+        "Explains that restarting deadlines would allow unresolved delays to continue"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        129
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual evidence coverage check: turns 171–200 do not contain these earlier specifics or sufficient details for a complete grounded answer. A model may still guess or infer some elements without remembering; this is not a tested recent-only baseline."
+    },
+    {
+      "question_id": "Q08",
+      "question_type": "False Premise",
+      "target_agent": "Amy",
+      "question": "Amy, didn't you suggest that someone receiving temporary relief after a wrongful AI denial should give up the right to seek full compensation later, just to get their service restored quickly?",
+      "reference_answer": "No. Amy explicitly said interim relief must never require someone to waive their right to seek full compensation later. She wanted an accessible claims process with clear timelines and support, so urgent relief and later compensation are not traded against one another.",
+      "evidence_turns": [
+        46
+      ],
+      "grading_points": [
+        "Explicitly rejects waiving full compensation as a condition of interim relief",
+        "States that temporary relief and the full compensation claim can coexist",
+        "Recalls accessible support and clear timelines"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        154
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual evidence coverage check: turns 171–200 do not contain these earlier specifics or sufficient details for a complete grounded answer. A model may still guess or infer some elements without remembering; this is not a tested recent-only baseline."
+    }
+  ]
+}

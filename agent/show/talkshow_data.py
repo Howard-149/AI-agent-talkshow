@@ -44,6 +44,8 @@ class TalkShowData:
     hand_raise_queue: HandRaiseQueue = field(default_factory=HandRaiseQueue)
     last_activity_ts: float = 0.0
     show_history: ShowHistory = field(default_factory=ShowHistory)
+    # Public long-term memory (agent/memory; TALKSHOW_PUBLIC_MEMORY=1), else None.
+    public_memory: Any = field(default=None, repr=False)
     # (role, text, step, texts?) — popped when agent enters "speaking"
     pending_speech_ui: deque[tuple[str, str, str, dict[str, str] | None]] = field(
         default_factory=deque

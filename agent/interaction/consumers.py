@@ -102,6 +102,19 @@ class SpeechConsumer(Protocol):
         """Wait until everything queued has been delivered."""
 
 
+HeardCallback = Callable[[Cue, int], None]
+
+
+def _report_heard(callback: HeardCallback | None, cue: Cue, chars: int) -> None:
+    """Tell the listener (public memory) that ``cue.text[:chars]`` reached the audience."""
+    if callback is None or chars <= 0:
+        return
+    try:
+        callback(cue, chars)
+    except Exception:
+        logger.exception("on_heard callback failed step=%s", cue.step)
+
+
 async def _run_on_start(cue: Cue) -> None:
     for callback in cue.on_start:
         try:
@@ -117,6 +130,8 @@ class ConsoleSpeechConsumer:
         self._open: Cue | None = None
         self._printed = 0
         self._last: Position | None = None
+        # (cue, chars) once a line is delivered — printed here counts as heard.
+        self.on_heard: HeardCallback | None = None
 
     async def submit(self, data: TalkShowData, cue: Cue) -> None:
         from agent.config import load_persona_name
@@ -129,6 +144,7 @@ class ConsoleSpeechConsumer:
                 emotion=cue.emotion,
             )
             self._last = (cue, len(cue.text))
+            _report_heard(self.on_heard, cue, len(cue.text))
             return
         await switch_to_role(None, data, cue.role, reason=f"panel:{cue.step}")
         print(f"\n{load_persona_name(cue.role)}: ", end="", flush=True)
@@ -150,6 +166,7 @@ class ConsoleSpeechConsumer:
             print(flush=True)
             self._open = None
             self._last = (cue, end)
+            _report_heard(self.on_heard, cue, end)
 
     def stop(self) -> tuple[Position | None, bool]:
         if self._open is None:
@@ -157,6 +174,7 @@ class ConsoleSpeechConsumer:
         cue, self._open = self._open, None
         print(flush=True)
         self._last = (cue, self._printed)
+        _report_heard(self.on_heard, cue, self._printed)
         return self._last, True
 
     def idle(self) -> bool:
@@ -310,6 +328,8 @@ class AVSpeechConsumer:
         self._last_end: float | None = None
         self._last_role: str | None = None
         self._backchannels: set[asyncio.Task] = set()
+        # (cue, chars) once a line has played (a cut line: the part that played).
+        self.on_heard: HeardCallback | None = None
         on = getattr(session, "on", None)
         if on is not None:
             on("agent_state_changed", self._on_agent_state)
@@ -381,6 +401,8 @@ class AVSpeechConsumer:
         else:
             position = self._last
         cut = self._current is not None or bool(self._queue)
+        if self._current is not None and position is not None:
+            _report_heard(self.on_heard, *position)  # barge-in: only what had played
         for task in [self._worker, self._speech, *self._backchannels]:
             if task is not None and not task.done():
                 task.cancel()
@@ -509,6 +531,7 @@ class AVSpeechConsumer:
                 self._data.show_closed = True
         cue.playout_done.set()
         self._last = (cue, heard)
+        _report_heard(self.on_heard, cue, heard)
         if cut_by_script and cue.interrupted_by:
             from agent.ui.ui_events import emit_interrupt
 

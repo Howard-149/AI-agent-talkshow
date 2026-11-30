@@ -1,0 +1,18 @@
+{
+  "topic": "Should We Prioritize Personal Happiness or Social Responsibility?",
+  "status": "complete",
+  "error": null,
+  "turns_target": 200,
+  "turns_written": 200,
+  "interrupted_lines": 24,
+  "backend": "openai",
+  "llm_base_url": "https://api.openai.com/v1",
+  "llm_model": "gpt-6-luna",
+  "seed": null,
+  "history_max_lines": 48,
+  "started": "2026-11-17T06:06:40",
+  "finished": "2026-11-17T06:50:12",
+  "transcript": "12_20261117-060640.txt",
+  "jsonl": "12_20261117-060640.jsonl",
+  "beats_completed": 0
+}

@@ -1,0 +1,18 @@
+{
+  "topic": "Is Social Media Bringing People Together or Driving Them Apart?",
+  "status": "complete",
+  "error": null,
+  "turns_target": 200,
+  "turns_written": 200,
+  "interrupted_lines": 20,
+  "backend": "openai",
+  "llm_base_url": "https://api.openai.com/v1",
+  "llm_model": "gpt-6-luna",
+  "seed": null,
+  "history_max_lines": 48,
+  "started": "2026-11-17T00:17:09",
+  "finished": "2026-11-17T01:00:35",
+  "transcript": "4_20261117-001709.txt",
+  "jsonl": "4_20261117-001709.jsonl",
+  "beats_completed": 0
+}

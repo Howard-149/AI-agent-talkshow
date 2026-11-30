@@ -990,6 +990,11 @@ class ThinkActionInteraction(TextOnlyInteraction):
         self._speech_line = cue.mark.line
         self.log_speech_start(data, role, text)
         await self.consumer.submit(data, cue)
+        from agent.memory import prefetch_memory
+
+        # The listeners' free-floor think at the end of this line retrieves with its text:
+        # start that now, while the line is disclosed (no-op without public memory).
+        prefetch_memory(data, role, text)
 
         start = 0
         for index, end in enumerate(boundaries):
@@ -2067,6 +2072,14 @@ class ThinkActionInteraction(TextOnlyInteraction):
             f"Latest public interval: {interval_text}\n"
             f"Complete visible speech prefix so far: {visible_text}\n\n"
         )
+        # Public memory (TALKSHOW_PUBLIC_MEMORY; "" when off): earlier lines that left the
+        # transcript window. In this user message, not the system prompt or history, so the
+        # cached prompt prefix stays the same.
+        from agent.memory import think_memory_block
+
+        memory = await think_memory_block(
+            data, role=role, speaker=speaker, visible_text=visible_text, floor_state=floor_state
+        )
         backchannel_note = "Decision controls only the main floor; a backchannel never requests the floor. "
         backchannel_guidance = (
             "Backchannels are OPTIONAL and independent of your main-floor decision: "
@@ -2111,6 +2124,7 @@ class ThinkActionInteraction(TextOnlyInteraction):
             f"{mood}"
             f"Current floor state: {floor_state}.\n"
             f"Current floor holder: {_speaker_name(speaker)} ({speaker}).\n"
+            f"{memory}"
             f"{latest}"
             f"{focus}"
             "Reflect privately on the actual point and possible next moves, then return "

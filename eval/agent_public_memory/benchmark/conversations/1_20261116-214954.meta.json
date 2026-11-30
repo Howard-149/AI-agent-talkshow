@@ -1,0 +1,18 @@
+{
+  "topic": "Is AI Making Humans Smarter or Lazier?",
+  "status": "complete",
+  "error": null,
+  "turns_target": 200,
+  "turns_written": 200,
+  "interrupted_lines": 19,
+  "backend": "openai",
+  "llm_base_url": "https://api.openai.com/v1",
+  "llm_model": "gpt-6-luna",
+  "seed": null,
+  "history_max_lines": 48,
+  "started": "2026-11-16T21:49:54",
+  "finished": "2026-11-16T22:34:07",
+  "transcript": "1_20261116-214954.txt",
+  "jsonl": "1_20261116-214954.jsonl",
+  "beats_completed": 0
+}
