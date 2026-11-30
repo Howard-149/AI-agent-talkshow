@@ -1,0 +1,18 @@
+{
+  "topic": "Can Humans and AI Form Genuine Friendships?",
+  "status": "complete",
+  "error": null,
+  "turns_target": 200,
+  "turns_written": 200,
+  "interrupted_lines": 26,
+  "backend": "openai",
+  "llm_base_url": "https://api.openai.com/v1",
+  "llm_model": "gpt-6-luna",
+  "seed": null,
+  "history_max_lines": 48,
+  "started": "2026-11-17T03:55:06",
+  "finished": "2026-11-17T04:39:31",
+  "transcript": "9_20261117-035506.txt",
+  "jsonl": "9_20261117-035506.jsonl",
+  "beats_completed": 0
+}

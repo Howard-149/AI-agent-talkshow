@@ -1,0 +1,18 @@
+{
+  "topic": "What Would Happen If Nobody Had to Work Anymore?",
+  "status": "complete",
+  "error": null,
+  "turns_target": 200,
+  "turns_written": 200,
+  "interrupted_lines": 17,
+  "backend": "openai",
+  "llm_base_url": "https://api.openai.com/v1",
+  "llm_model": "gpt-6-luna",
+  "seed": null,
+  "history_max_lines": 48,
+  "started": "2026-11-17T08:18:47",
+  "finished": "2026-11-17T09:08:55",
+  "transcript": "15_20261117-081847.txt",
+  "jsonl": "15_20261117-081847.jsonl",
+  "beats_completed": 0
+}

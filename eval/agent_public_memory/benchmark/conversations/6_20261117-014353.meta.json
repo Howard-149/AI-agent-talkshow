@@ -1,0 +1,18 @@
+{
+  "topic": "Does Money Really Buy Happiness?",
+  "status": "complete",
+  "error": null,
+  "turns_target": 200,
+  "turns_written": 200,
+  "interrupted_lines": 22,
+  "backend": "openai",
+  "llm_base_url": "https://api.openai.com/v1",
+  "llm_model": "gpt-6-luna",
+  "seed": null,
+  "history_max_lines": 48,
+  "started": "2026-11-17T01:43:53",
+  "finished": "2026-11-17T02:27:40",
+  "transcript": "6_20261117-014353.txt",
+  "jsonl": "6_20261117-014353.jsonl",
+  "beats_completed": 0
+}

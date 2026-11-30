@@ -1,0 +1,18 @@
+{
+  "topic": "Should Humanity Focus on Exploring Space or Fixing Earth?",
+  "status": "complete",
+  "error": null,
+  "turns_target": 200,
+  "turns_written": 200,
+  "interrupted_lines": 22,
+  "backend": "openai",
+  "llm_base_url": "https://api.openai.com/v1",
+  "llm_model": "gpt-6-luna",
+  "seed": null,
+  "history_max_lines": 48,
+  "started": "2026-11-17T03:09:42",
+  "finished": "2026-11-17T03:55:04",
+  "transcript": "8_20261117-030942.txt",
+  "jsonl": "8_20261117-030942.jsonl",
+  "beats_completed": 0
+}

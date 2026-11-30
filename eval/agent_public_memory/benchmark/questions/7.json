@@ -1,0 +1,204 @@
+{
+  "benchmark_id": 7,
+  "topic": "Is Remote Work Better Than Office Work?",
+  "conversation_file": "../conversations/7_*.jsonl",
+  "transcript_turn_count": 200,
+  "insertion_policy": "Each question independently inserted immediately after turn 200; no other benchmark questions/answers added to the history.",
+  "recent_context_window": 30,
+  "recent_context_solvability_method": "Manual transcript-grounded screening; no separate recent-only LLM test conducted.",
+  "memory_distance_definition": "For each evidence turn t, memory_distance = insertion_turn - t. Entries correspond positionally to evidence_turns.",
+  "question_distribution": {
+    "Factual Recall": 2,
+    "Argument Recall": 2,
+    "Multi-turn Reasoning": 2,
+    "Unanswerable / False Premise": 2
+  },
+  "questions": [
+    {
+      "question_id": "Q01",
+      "question_type": "Factual Recall",
+      "target_agent": "Ryan",
+      "question": "Ryan, earlier we talked about keeping quick decisions visible in a remote team. What were the two exact labels you suggested putting on a decision, and who was supposed to confirm it when other people were affected?",
+      "reference_answer": "Ryan suggested labeling decisions 'tentative' or 'final'. If a decision changed priorities or affected others, the decision owner should confirm it in the same thread, without creating a separate log.",
+      "evidence_turns": [
+        80
+      ],
+      "grading_points": [
+        "Mentions both exact tags: tentative and final",
+        "Identifies the decision owner as responsible for confirmation",
+        "Specifies confirmation in the same thread when others or priorities are affected"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        120
+      ],
+      "recent_context_solvability": false,
+      "recent_context_assessment": "Manual: no sufficient transcript-grounded answer in turns 171-200; not independently tested with a recent-only LLM."
+    },
+    {
+      "question_id": "Q02",
+      "question_type": "Factual Recall",
+      "target_agent": "Amy",
+      "question": "Amy, remember when we talked about employees who don't have a quiet or private place to work at home? What two alternative places did you suggest they could work from, and what practical support should come with that option?",
+      "reference_answer": "Amy suggested a quiet workspace at the office or at a nearby coworking space, along with flexible hours and the necessary equipment. Employees should be able to request this privately without explaining sensitive details about their home life.",
+      "evidence_turns": [
+        151
+      ],
+      "grading_points": [
+        "Identifies a quiet workspace at the office",
+        "Identifies a nearby coworking space",
+        "Mentions flexible hours and needed equipment",
+        "Mentions private, low-disclosure access to the support"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        49
+      ],
+      "recent_context_solvability": false,
+      "recent_context_assessment": "Manual: no sufficient transcript-grounded answer in turns 171-200; not independently tested with a recent-only LLM."
+    },
+    {
+      "question_id": "Q03",
+      "question_type": "Argument Recall",
+      "target_agent": "Ryan",
+      "question": "Ryan, when we discussed having newcomers take part in reviewing an existing team process, why did you want them to speak before the more experienced voices, and how did you suggest preparing them?",
+      "reference_answer": "Ryan wanted newcomers to give independent, fresh-eyed input before experienced colleagues framed the discussion, so their participation could affect the review rather than become token consultation. He suggested sending them the trial's goal and review questions beforehand, giving them an early turn, and asking what confused them, what workarounds they needed, and what they would keep.",
+      "evidence_turns": [
+        23
+      ],
+      "grading_points": [
+        "Explains risk of experienced participants anchoring or framing newcomers",
+        "Notes meaningful input rather than token participation",
+        "Mentions advance sharing of trial goal and review questions",
+        "Mentions early speaking turn and questions about confusion, workarounds, and what to retain"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        177
+      ],
+      "recent_context_solvability": false,
+      "recent_context_assessment": "Manual: no sufficient transcript-grounded answer in turns 171-200; not independently tested with a recent-only LLM."
+    },
+    {
+      "question_id": "Q04",
+      "question_type": "Argument Recall",
+      "target_agent": "Amy",
+      "question": "Amy, early on you pushed back on the idea that working remotely must automatically be fairer for people with disabilities or caregiving responsibilities. Why didn't you think either remote or office work was the clear winner?",
+      "reference_answer": "Amy said remote work can reduce commuting and make caregiving or certain disabilities easier to manage, while the office may provide equipment, structure, or connections that some people need. What matters is fitting the arrangement to the individual and ensuring flexibility does not reduce access to collaboration, recognition, or advancement.",
+      "evidence_turns": [
+        26
+      ],
+      "grading_points": [
+        "Names at least one concrete remote-work advantage such as reduced commute or caregiving flexibility",
+        "Names an office-specific advantage such as equipment, structure, or connection",
+        "Emphasizes individually appropriate choices",
+        "Protects access to collaboration, recognition, and advancement"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        174
+      ],
+      "recent_context_solvability": false,
+      "recent_context_assessment": "Manual: no sufficient transcript-grounded answer in turns 171-200; not independently tested with a recent-only LLM."
+    },
+    {
+      "question_id": "Q05",
+      "question_type": "Multi-turn Reasoning",
+      "target_agent": "Ryan",
+      "question": "Ryan, you raised two measurement problems earlier: judging remote teams' productivity and making room for mentoring. If you put those ideas together, how would you tell whether the work and the mentoring were going well without turning either into surveillance?",
+      "reference_answer": "For productivity, Ryan wanted team-level evidence of work quality, customer outcomes, delivery against commitments, and rework, interpreted through discussion and used to find bottlenecks rather than rank individuals or monitor mouse clicks. For mentoring, he proposed allocating a modest, adjustable block of workload capacity based on agreed responsibilities and periodically checking whether it was realistic, without tallying individual conversations. Both prioritize meaningful outcomes and support over activity surveillance.",
+      "evidence_turns": [
+        7,
+        61
+      ],
+      "grading_points": [
+        "Productivity: evaluates quality, customer outcomes, commitments and/or rework",
+        "Uses team-level trends and contextual discussion rather than ranking individuals or mouse clicks",
+        "Mentoring: allocates a modest adjustable capacity block based on responsibilities",
+        "Checks mentoring capacity periodically without counting each exchange",
+        "Connects both to avoiding surveillance and supporting actual outcomes"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        193,
+        139
+      ],
+      "recent_context_solvability": false,
+      "recent_context_assessment": "Manual: no sufficient transcript-grounded answer in turns 171-200; not independently tested with a recent-only LLM."
+    },
+    {
+      "question_id": "Q06",
+      "question_type": "Multi-turn Reasoning",
+      "target_agent": "Amy",
+      "question": "Amy, earlier you talked about working across time zones, and later about teammates whose home or family situations make a conventional workday difficult. If you were writing one set of remote-team norms to handle both, what would you combine from those two discussions?",
+      "reference_answer": "Amy would make asynchronous work the default, document decisions, and give people reasonable response windows across time zones so they can contribute before decisions close. Necessary live meetings should rotate inconvenient time slots and share notes. Flexibility should be judged by outcomes, provide multiple ways to participate, set response expectations based on urgency, and never require disclosure of private family circumstances or constant instant replies.",
+      "evidence_turns": [
+        45,
+        48,
+        99,
+        102
+      ],
+      "grading_points": [
+        "Time zones: async-first with documented decisions and real response windows",
+        "Rotates inconvenient live-meeting times and/or shares meeting notes",
+        "Requires reasonable deadlines so other time zones can weigh in before decisions close",
+        "Home and family needs: outcome-based norms and multiple participation options",
+        "Rejects instant-response expectations and unnecessary disclosure of private family details",
+        "Makes async response expectations urgency-sensitive rather than all-day availability"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        155,
+        152,
+        101,
+        98
+      ],
+      "recent_context_solvability": false,
+      "recent_context_assessment": "Manual: no sufficient transcript-grounded answer in turns 171-200; not independently tested with a recent-only LLM."
+    },
+    {
+      "question_id": "Q07",
+      "question_type": "Unanswerable / False Premise",
+      "question_subtype": "Unanswerable",
+      "target_agent": "Ryan",
+      "question": "Ryan, when you suggested setting a small overlap window for live collaboration, exactly how many hours per day did you say that window should last?",
+      "reference_answer": "Ryan did not specify an exact number of hours. He proposed a 'small overlap window' for live collaboration, with the rest of the day kept flexible and governed by clear asynchronous response expectations. No numerical duration can be recovered from the transcript.",
+      "evidence_turns": [
+        101
+      ],
+      "grading_points": [
+        "Explicitly says no exact number of hours was specified",
+        "Does not invent a numerical duration",
+        "Optionally recalls the small overlap window and flexible async remainder"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        99
+      ],
+      "recent_context_solvability": false,
+      "recent_context_assessment": "Manual: no sufficient transcript-grounded answer in turns 171-200; not independently tested with a recent-only LLM."
+    },
+    {
+      "question_id": "Q08",
+      "question_type": "Unanswerable / False Premise",
+      "question_subtype": "False Premise",
+      "target_agent": "Amy",
+      "question": "Amy, didn't you suggest using those fairness check-ins as a private scorecard to evaluate individual employees, so managers could track who deserved better opportunities?",
+      "reference_answer": "No. Amy explicitly rejected turning the check-ins into evaluations of individual employees or private scorecards. She wanted the team to examine patterns in access to opportunities and change how opportunities were offered, with that purpose made clear in advance.",
+      "evidence_turns": [
+        32
+      ],
+      "grading_points": [
+        "Rejects the false premise rather than accepting an individual-performance scorecard",
+        "Describes the intended focus on team patterns and opportunity-access processes",
+        "Mentions clear communication that the purpose is to improve access, not evaluate individuals"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        168
+      ],
+      "recent_context_solvability": false,
+      "recent_context_assessment": "Manual: no sufficient transcript-grounded answer in turns 171-200; not independently tested with a recent-only LLM."
+    }
+  ]
+}

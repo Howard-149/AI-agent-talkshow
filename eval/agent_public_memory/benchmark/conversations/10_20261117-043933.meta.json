@@ -1,0 +1,18 @@
+{
+  "topic": "Is Competition or Cooperation Better for Human Progress?",
+  "status": "complete",
+  "error": null,
+  "turns_target": 200,
+  "turns_written": 200,
+  "interrupted_lines": 21,
+  "backend": "openai",
+  "llm_base_url": "https://api.openai.com/v1",
+  "llm_model": "gpt-6-luna",
+  "seed": null,
+  "history_max_lines": 48,
+  "started": "2026-11-17T04:39:33",
+  "finished": "2026-11-17T05:23:22",
+  "transcript": "10_20261117-043933.txt",
+  "jsonl": "10_20261117-043933.jsonl",
+  "beats_completed": 0
+}

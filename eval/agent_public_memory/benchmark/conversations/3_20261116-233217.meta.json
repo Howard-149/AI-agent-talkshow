@@ -1,0 +1,18 @@
+{
+  "topic": "Should We Trust AI to Make Important Decisions?",
+  "status": "complete",
+  "error": null,
+  "turns_target": 200,
+  "turns_written": 200,
+  "interrupted_lines": 28,
+  "backend": "openai",
+  "llm_base_url": "https://api.openai.com/v1",
+  "llm_model": "gpt-6-luna",
+  "seed": null,
+  "history_max_lines": 48,
+  "started": "2026-11-16T23:32:17",
+  "finished": "2026-11-17T00:17:07",
+  "transcript": "3_20261116-233217.txt",
+  "jsonl": "3_20261116-233217.jsonl",
+  "beats_completed": 0
+}

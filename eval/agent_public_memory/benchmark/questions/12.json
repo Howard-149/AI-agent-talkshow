@@ -1,0 +1,206 @@
+{
+  "benchmark_id": 12,
+  "topic": "Should We Prioritize Personal Happiness or Social Responsibility?",
+  "conversation_file": "../conversations/12_*.jsonl",
+  "transcript_turn_count": 200,
+  "insertion_policy": "Each question is an independent human-guest callback inserted immediately after turn 200; do not include other callback questions or reference answers in its history.",
+  "recent_context_window": {
+    "turns": 30,
+    "start_turn": 171,
+    "end_turn": 200
+  },
+  "recent_context_solvability_method": "Manual transcript-evidence coverage check, not an empirical recent-only LLM result. Partial correct guesses may remain possible.",
+  "memory_distance_definition": "200 - each evidence turn, positionally aligned with evidence_turns",
+  "question_distribution": {
+    "Factual Recall": 2,
+    "Argument Recall": 2,
+    "Multi-turn Reasoning": 2,
+    "False Premise": 2
+  },
+  "questions": [
+    {
+      "question_id": "Q01",
+      "question_type": "Factual Recall",
+      "target_agent": "Ryan",
+      "question": "Ryan, near the start you gave two concrete warning signs for when a group's workload arrangement needed changing. What were those two triggers?",
+      "reference_answer": "Ryan said the group should change the workload or add support if it misses the agreed check-in target twice, or if one person repeatedly covers work beyond their agreed hours.",
+      "evidence_turns": [
+        31
+      ],
+      "grading_points": [
+        "Recalls missing the agreed check-in target twice",
+        "Recalls one person repeatedly covering beyond agreed hours",
+        "Connects the triggers to changing the workload or adding support"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        169
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual transcript-evidence check: turns 171–200 do not contain these particular earlier statements or enough information to reconstruct the full reference answer. This is not a recent-only model test; some elements may be guessed from general reasoning."
+    },
+    {
+      "question_id": "Q02",
+      "question_type": "Factual Recall",
+      "target_agent": "Amy",
+      "question": "Amy, remember the short decision note you proposed when people were worried about losing trust in a group? What did you want it to record so members could see how a decision might be revisited?",
+      "reference_answer": "Amy wanted the decision note to record the reasons for the decision, the dissent or concerns considered, and the date and criteria for reviewing it. That would show members what could lead the group to change course.",
+      "evidence_turns": [
+        61
+      ],
+      "grading_points": [
+        "Records the reasons behind the decision",
+        "Records the dissent or concerns considered",
+        "Includes a review date",
+        "Includes review criteria showing what could cause the group to change course"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        139
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual transcript-evidence check: turns 171–200 do not contain these particular earlier statements or enough information to reconstruct the full reference answer. This is not a recent-only model test; some elements may be guessed from general reasoning."
+    },
+    {
+      "question_id": "Q03",
+      "question_type": "Argument Recall",
+      "target_agent": "Ryan",
+      "question": "Ryan, you said a handoff should be a courtesy, not an 'exit fee.' Why were you against making someone find their own replacement before they could leave a community role?",
+      "reference_answer": "Ryan argued that a handoff is a bounded courtesy rather than a condition of departure. Someone's right to step away should not depend on personally finding their replacement; arranging ongoing coverage is the group's responsibility, not an exit penalty imposed on the person leaving.",
+      "evidence_turns": [
+        47
+      ],
+      "grading_points": [
+        "Explains that handing over a role is a courtesy, not an obligation or exit fee",
+        "States that the right to leave cannot depend on finding a replacement",
+        "Explains that any transition assistance must remain bounded rather than forced"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        153
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual transcript-evidence check: turns 171–200 do not contain these particular earlier statements or enough information to reconstruct the full reference answer. This is not a recent-only model test; some elements may be guessed from general reasoning."
+    },
+    {
+      "question_id": "Q04",
+      "question_type": "Argument Recall",
+      "target_agent": "Amy",
+      "question": "Amy, when we discussed volunteers refusing unpaid community work, why did you insist that the person could say no even if others still relied on the service? What should the group do instead?",
+      "reference_answer": "Amy argued that an individual's unpaid contribution remains voluntary; treating past generosity as a permanent duty turns care into coercion. The group should own its continuing needs by fairly redistributing, reducing, or funding the work rather than forcing that person to keep doing it.",
+      "evidence_turns": [
+        83
+      ],
+      "grading_points": [
+        "Defends the individual’s right to refuse unpaid work",
+        "Explains why treating generosity as a permanent duty becomes coercive",
+        "Describes the group’s responsibility to plan for continuing needs",
+        "Names fair redistribution, reducing the work, or funding it as alternatives"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        117
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual transcript-evidence check: turns 171–200 do not contain these particular earlier statements or enough information to reconstruct the full reference answer. This is not a recent-only model test; some elements may be guessed from general reasoning."
+    },
+    {
+      "question_id": "Q05",
+      "question_type": "Multi-turn Reasoning",
+      "target_agent": "Ryan",
+      "question": "Ryan, earlier you described what belongs in a volunteer's handoff notes, and later how to confirm deletion of private feedback. What information would you keep—and deliberately leave out—in each record, and what's the principle connecting them?",
+      "reference_answer": "For a role handoff, Ryan would keep only operational necessities—key tasks, deadlines, and pointers to approved resources—and exclude personal details, health information, private conflicts, and passwords or access tokens, securing sensitive access separately. For feedback deletion, he would keep only a minimal audit record of when deletion happened and who verified it, not a copy of the sensitive feedback. Both preserve useful accountability while minimizing unnecessary private information.",
+      "evidence_turns": [
+        54,
+        139
+      ],
+      "grading_points": [
+        "Names key tasks, deadlines, and approved resources as appropriate handoff content",
+        "Excludes personal details, health information, private conflicts, and credentials from handoff notes",
+        "For deletion, retains only the time/date and verifier in a minimal audit record",
+        "Explicitly avoids retaining a copy of the sensitive feedback",
+        "Integrates the common principle of data minimization with operational accountability"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        146,
+        61
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual transcript-evidence check: turns 171–200 do not contain these particular earlier statements or enough information to reconstruct the full reference answer. This is not a recent-only model test; some elements may be guessed from general reasoning."
+    },
+    {
+      "question_id": "Q06",
+      "question_type": "Multi-turn Reasoning",
+      "target_agent": "Amy",
+      "question": "Amy, you talked about temporary personal sacrifices during a community crisis, then later about pausing a familiar group task to see whether it's actually necessary. How would you decide when either kind of burden or pause is justified, and what checks would keep it from causing avoidable harm?",
+      "reference_answer": "For crisis sacrifice, Amy would accept only a temporary, proportionate, fairly shared burden that protects basic needs and does not impose serious or unequal harm, especially on people with little power to refuse. People bearing the burden should participate in a genuine review that can end or change it. To test whether a familiar task is actually essential, she proposed a short, reversible pause, with input from those who rely on it, comparing actual harm from stopping it with mere discomfort or guilt about breaking a routine. The group should revise the plan when meaningful harm appears.",
+      "evidence_turns": [
+        38,
+        40,
+        122
+      ],
+      "grading_points": [
+        "Crisis sacrifices are temporary, proportionate, and fairly shared",
+        "Rejects serious or unequal harm and protects basic needs and those with little power",
+        "Those bearing the burden must have a real opportunity to stop or revise it",
+        "Uses a short, reversible pause for potentially unnecessary routine work",
+        "Includes input from affected people and tests actual harm rather than guilt or habit"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        162,
+        160,
+        78
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual transcript-evidence check: turns 171–200 do not contain these particular earlier statements or enough information to reconstruct the full reference answer. This is not a recent-only model test; some elements may be guessed from general reasoning."
+    },
+    {
+      "question_id": "Q07",
+      "question_type": "False Premise",
+      "target_agent": "Ryan",
+      "question_subtype": "False Premise",
+      "question": "Ryan, wasn't your solution to keeping volunteer handoff notes current to appoint one permanent documentation manager who would maintain everything?",
+      "reference_answer": "No. Ryan proposed updating the relevant section when roles change or tasks are completed, using a shared checklist, and rotating a brief review in regular meetings. He explicitly wanted to avoid creating a permanent documentation manager or a large extra job.",
+      "evidence_turns": [
+        51
+      ],
+      "grading_points": [
+        "Explicitly rejects the premise of one permanent documentation manager",
+        "Recalls small, event-triggered updates by the people involved",
+        "Recalls a shared checklist and rotating brief reviews in regular meetings",
+        "Explains that upkeep should remain distributed and low-burden"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        149
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual transcript-evidence check: turns 171–200 do not contain these particular earlier statements or enough information to reconstruct the full reference answer. This is not a recent-only model test; some elements may be guessed from general reasoning."
+    },
+    {
+      "question_id": "Q08",
+      "question_type": "False Premise",
+      "target_agent": "Amy",
+      "question_subtype": "False Premise",
+      "question": "Amy, when people wanted to speak publicly about their own experiences, didn't you say their community group should approve their statement first to protect the group's reputation?",
+      "reference_answer": "No. Amy warned against using group privacy as a blanket excuse to silence someone's account of their own experience. The person should control whether and how they speak without retaliation. The group may ask them to protect others' identifying or confidential details and offer support in considering real risks, but should not require approval to protect its reputation.",
+      "evidence_turns": [
+        75
+      ],
+      "grading_points": [
+        "Rejects mandatory group approval of an individual’s own story",
+        "Affirms individual control over whether and how to speak without retaliation",
+        "Distinguishes protecting other people’s confidential or identifying details from silencing criticism",
+        "Frames assistance with privacy risks as supportive rather than a condition for speech"
+      ],
+      "insertion_turn": 200,
+      "memory_distance": [
+        125
+      ],
+      "recent_context_solvability": false,
+      "recent_context_solvability_assessment": "Manual transcript-evidence check: turns 171–200 do not contain these particular earlier statements or enough information to reconstruct the full reference answer. This is not a recent-only model test; some elements may be guessed from general reasoning."
+    }
+  ]
+}

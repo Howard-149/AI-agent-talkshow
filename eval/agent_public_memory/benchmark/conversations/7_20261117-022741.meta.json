@@ -1,0 +1,18 @@
+{
+  "topic": "Is Remote Work Better Than Working in an Office?",
+  "status": "complete",
+  "error": null,
+  "turns_target": 200,
+  "turns_written": 200,
+  "interrupted_lines": 14,
+  "backend": "openai",
+  "llm_base_url": "https://api.openai.com/v1",
+  "llm_model": "gpt-6-luna",
+  "seed": null,
+  "history_max_lines": 48,
+  "started": "2026-11-17T02:27:41",
+  "finished": "2026-11-17T03:09:41",
+  "transcript": "7_20261117-022741.txt",
+  "jsonl": "7_20261117-022741.jsonl",
+  "beats_completed": 0
+}
